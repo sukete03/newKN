@@ -44,9 +44,6 @@ https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
 
 ****************************************ANTV*******************************************************************
 
-#EXTINF:-1 tvg-id="ANTV.id" tvg-logo="https://iili.io/oKaE17n.png" group-title="Indonesia Channels",ANTV
-http://103.165.207.108:8000/play/a004/index.m3u8
-
 ##EXTINF:-1 tvg-id="ANTV.id@SD" tvg-logo="https://iili.io/oKaE17n.png" group-title="Indonesia Channels",ANTV
 ##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 ##EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -59,16 +56,18 @@ http://103.165.207.108:8000/play/a004/index.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#https://nextgenz.my.id/event/pidio/play.mpd?id=782&type=dash
+http://103.165.207.108:8000/play/a004/index.m3u8
 
+
+**************************************************TRANSTV*********************************************************
+
+#EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
+#EXTVLCOPT:http-origin=https://20.detik.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="TransTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/__j35q7LPpcS2EgkR7v8GpE4USQ=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/733/ecaa60.png" group-title="Indonesia Channels",TransTV (Detik)
+https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 
 **************************************************TRANS7*********************************************************
-
-#EXTINF:-1 tvg-id="TransTV.id" tvg-logo="https://iili.io/oKaWDcN.png",TransTV
-#EXTGRP:Indonesia Channels
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#EXTVLCOPT:http-user-agent=VideoPlayer/4.3.0-WITH_ADS
-https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100_sleng.m3u8
 
 #EXTINF:-1 tvg-id="Trans7.id" tvg-logo="https://iili.io/oKaWp9t.png",Trans7
 #EXTGRP:Indonesia Channels
@@ -78,9 +77,6 @@ https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_s
 
 ******************************************SCTV******************************************************************************
 
-#EXTINF:-1 tvg-id="SCTV.id" tvg-logo="https://iili.io/oKaWeMx.png" group-title="Indonesia Channels",SCTV
-http://103.165.207.108:8000/play/a00b/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://iili.io/oKaWeMx.png" group-title="Indonesia Channels",SCTV II
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
@@ -89,7 +85,7 @@ http://103.165.207.108:8000/play/a00b/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
-#https://beetv.my.id/xstreamx/vd.m3u8?ch=sctv
+http://103.165.207.108:8000/play/a00b/index.m3u8
 
 
 ************************************INDOSIAR********************************************************************
@@ -134,10 +130,7 @@ https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8
 
 ********************************************HANACARAKA*************************************************************
 
-#EXTINF:-1 tvg-id="Hanacaraka TV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://iili.io/oKaG22t.png" group-title="Indonesia Channels",Hanacaraka TV (Vision+)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/hanacaraka/index.m3u8
+
 
 *********************************************************JOWO********************************************************************************************
 
@@ -213,11 +206,7 @@ https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100
 #EXTVLCOPT:http-user-agent=VideoPlayer/4.3.0-WITH_ADS
 https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
 
-#EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
-#EXTVLCOPT:http-origin=https://20.detik.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="TransTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/__j35q7LPpcS2EgkR7v8GpE4USQ=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/733/ecaa60.png" group-title="Indonesia Channels",TransTV (Detik)
-https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
+
 
 #EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
 #EXTVLCOPT:http-origin=https://20.detik.com
