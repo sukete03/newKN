@@ -44,26 +44,15 @@ https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
 
 ****************************************ANTV*******************************************************************
 
-##EXTINF:-1 tvg-id="ANTV.id@SD" tvg-logo="https://iili.io/oKaE17n.png" group-title="Indonesia Channels",ANTV
-##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-##EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-##https://proxy-v.rctiplus.id/live/web/antv/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://iili.io/oKaE17n.png" group-title="Indonesia Channels",ANTV
+#EXTINF:-1 group-title="Lokal ID" tvg-logo="https://iili.io/oKaE17n.png",ANTV
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
 #EXTVLCOPT:http-origin=http://www.vidio.com
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-http://103.165.207.108:8000/play/a004/index.m3u8
-
-#EXTINF:-1 tvg-id="ANTV.id tvg-url="tvg-url="https://bit.ly/IndonesiaEpg" tvg-logo="https://i.pinimg.com/736x/b2/42/12/b24212e296c77e78056a30a439e59b61.jpg",ANTV
-#EXTGRP:Indonesia Channels
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
-#EXTVLCOPT:http-referrer=http://www.vidio.com/
-#EXTVLCOPT:http-origin=http://www.vidio.com
 https://nextgenz.my.id/event/pidio/play.mpd?id=782&type=dash
+#https://beetv.my.id/xstreamx/vd.m3u8?ch=antv
 
 **************************************************TRANSTV*********************************************************
 
